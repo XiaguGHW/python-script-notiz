@@ -2149,10 +2149,10 @@
       "company_size_status": "verified_large_group",
       "commute_status": "verified_within_60m",
       "work_form": "hybrid; mobile work by arrangement",
-      "eligibility_status": "status_unclear",
-      "exclusion_reason": "Official page is highly relevant and fresh, but labels the role only Praktikum and does not explicitly confirm that freiwilliges Praktikum is accepted.",
+      "eligibility_status": "excluded_stale_posting",
+      "exclusion_reason": "Official publication date 2026-11-03 is older than 20 days and no qualifying official deadline was found.",
       "first_seen": "2026-11-09",
-      "last_checked": "2026-11-09",
+      "last_checked": "2026-11-30",
       "source_discovery": [
         "Bosch official job page",
         "targeted web search"
@@ -4224,10 +4224,10 @@
       "location": "Obere Waldplätze 13, 70569 Stuttgart-Vaihingen",
       "official_posted_date": "2026-11-05",
       "official_deadline": null,
-      "eligibility_status": "status_unclear",
-      "exclusion_reason": "Official site and application link visible, but official SmartRecruiters API active=false. Current opening status is contradictory; not recommended.",
+      "eligibility_status": "excluded_stale_posting",
+      "exclusion_reason": "Official publication date 2026-11-05 is older than 20 days and no qualifying official deadline was found.",
       "first_seen": "2026-11-20",
-      "last_checked": "2026-11-20",
+      "last_checked": "2026-11-30",
       "source_discovery": [
         "targeted official-source discovery"
       ]
@@ -4283,15 +4283,16 @@
       "commute_score": 2,
       "company_score": 5,
       "overall_score": 4.1,
-      "eligibility_status": "eligible_recommended",
+      "eligibility_status": "excluded_expired_deadline",
       "freshness_evidence": "Official publication period 2026-11-03 to 2026-11-24; scan is on final application day.",
       "first_seen": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-11-30",
       "source_discovery": [
         "Stepstone targeted search",
         "Daimler Truck official portal"
       ],
-      "detail_file": "Career-Monitor/Werkstudent/2026-11-23_daimler-truck_advanced-automation-physical-ai.md"
+      "detail_file": "Career-Monitor/Werkstudent/2026-11-23_daimler-truck_advanced-automation-physical-ai.md",
+      "exclusion_reason": "Official application deadline was 2026-11-24 and has passed."
     },
     {
       "id": "bosch:REF301368C",
@@ -4615,6 +4616,278 @@
       "last_checked": "2026-11-23",
       "source_discovery": [
         "Deutsche Telekom official career page"
+      ]
+    },
+    {
+      "id": "bosch:REF302070I",
+      "title": "Praktikum in KI-Schulungen, Prompting und AI Tools mit UX-Fokus",
+      "company": "Robert Bosch GmbH",
+      "category": "A_stuttgart_local",
+      "official_url": "https://jobs.bosch.de/job/Praktikum-in-KI-Schulungen-Prompting-und-AI-Tools-mit-UX-Fokus-Stuttgart-Feuerbach?id=7a58613b-6114-4264-b4b8-74db0e63f35f",
+      "official_posted_date": "2026-11-27",
+      "location": "Stuttgart-Feuerbach",
+      "contract_type": "Praktikum, Vollzeit, 6 Monate",
+      "company_size_status": "verified_large_group",
+      "commute_status": "verified_within_60m",
+      "work_form": "partly mobile, 1–2 days/week",
+      "eligibility_status": "status_unclear",
+      "exclusion_reason": "Official page does not explicitly state freiwilliges Praktikum or acceptance of voluntary interns.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "Bosch official portal"
+      ]
+    },
+    {
+      "id": "mercedes:246007",
+      "title": "Werkstudent*in IT-Analytik, KI & Enterprise Architektur Qualitätsmanagement",
+      "company": "Mercedes-Benz AG",
+      "category": "A_stuttgart_local",
+      "official_url": "https://jobs.mercedes-benz.com/werkstudent*in-it-analytik-ki-and-enterprise-architektur-qualitatsmanagement-246007-mer0004a1z",
+      "location": "not exposed in retrievable official role text",
+      "contract_type": "Werkstudent",
+      "company_size_status": "verified_large_group",
+      "work_form": "not stated",
+      "eligibility_status": "status_unclear",
+      "exclusion_reason": "Official role is current and relevant but retrieved official page does not expose a reliable publication date/deadline or office location/commute evidence.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "Mercedes-Benz official portal"
+      ]
+    },
+    {
+      "id": "daimler-truck:426477",
+      "title": "Praktikum im Bereich Machine Learning und Robotik ab Januar 2027",
+      "company": "Daimler Truck AG",
+      "category": "A_stuttgart_local",
+      "official_url": "https://jobsearch.daimlertruck.com/index.php?ac=jobad&id=426477",
+      "location": "Leinfelden-Echterdingen / ARENA2036 (search discovery)",
+      "contract_type": "Praktikum",
+      "company_size_status": "verified_large_public_company",
+      "eligibility_status": "closed",
+      "exclusion_reason": "Direct official vacancy URL returned HTTP 410 on 2026-11-30.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "Daimler Truck official portal"
+      ]
+    },
+    {
+      "id": "trumpf:R00043267",
+      "title": "Praktikum / Abschlussarbeit: KI-gestützte Tools für Zeichnungsprüfung und Konstruktionsautomatisierung (2D/3D CAD) (SS27)",
+      "company": "TRUMPF SE + Co. KG",
+      "category": "A_stuttgart_local",
+      "official_url": "https://trumpf.wd3.myworkdayjobs.com/TRUMPF_Students/job/Ditzingen/Praktikum---Abschlussarbeit-EUV-Mechanik---Optomechanik--SS27-_R00043267",
+      "location": "Ditzingen",
+      "contract_type": "Praktikum/Abschlussarbeit",
+      "company_size_status": "verified_large_company",
+      "commute_status": "verified_within_60m",
+      "work_form": "not stated",
+      "eligibility_status": "status_unclear",
+      "exclusion_reason": "Official discovery page did not explicitly accept freiwilliges Praktikum and did not expose reliable publication/deadline evidence.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "TRUMPF official Workday"
+      ]
+    },
+    {
+      "id": "trumpf:R00043261",
+      "title": "Praktikum in der Entwicklung von Prozesssensorik beim Laserschneiden (SS27)",
+      "company": "TRUMPF SE + Co. KG",
+      "category": "A_stuttgart_local",
+      "official_url": "https://trumpf.wd3.myworkdayjobs.com/TRUMPF_Students/job/Ditzingen/Praktikum-in-der-Entwicklung-von-Prozesssensorik-beim-Laserschneiden--SS27-_R00043261",
+      "location": "Ditzingen",
+      "contract_type": "Praktikum",
+      "company_size_status": "verified_large_company",
+      "commute_status": "verified_within_60m",
+      "work_form": "not stated",
+      "eligibility_status": "status_unclear",
+      "exclusion_reason": "Official discovery page did not explicitly accept freiwilliges Praktikum and did not expose reliable publication/deadline evidence.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "TRUMPF official Workday"
+      ]
+    },
+    {
+      "id": "trumpf:R00043215",
+      "title": "Praktikum R&D Laser Application – Data Fusion AI und Laserschweißen (SS27)",
+      "company": "TRUMPF SE + Co. KG",
+      "category": "A_stuttgart_local",
+      "official_url": "https://trumpf.wd3.myworkdayjobs.com/en-US/TRUMPF_Students/job/Praktikum-R-D-Laser-Application---Data-Fusion-AI-und-Laserschweien--SS27-_R00043215",
+      "location": "Ditzingen",
+      "contract_type": "Praktikum",
+      "company_size_status": "verified_large_company",
+      "commute_status": "verified_within_60m",
+      "work_form": "not stated",
+      "eligibility_status": "status_unclear",
+      "exclusion_reason": "Official discovery page did not explicitly accept freiwilliges Praktikum and did not expose reliable publication/deadline evidence.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "TRUMPF official Workday"
+      ]
+    },
+    {
+      "id": "sap:744000162299768",
+      "title": "Working Student (f/m/d) - Multimodal AI Interaction Alignment Research",
+      "company": "SAP SE",
+      "category": "B_fully_remote_germany",
+      "official_url": "https://jobs.sap.com/en/jobs/744000162299768/working-student-fmd-multimodal-ai-interaction-alignment-research/",
+      "location": "Berlin",
+      "contract_type": "Working Student, Part-time",
+      "company_size_status": "verified_large_company",
+      "work_form": "hybrid",
+      "eligibility_status": "excluded_not_fully_remote",
+      "exclusion_reason": "Official role explicitly says Hybrid and Berlin; it does not meet B.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "SAP official portal"
+      ]
+    },
+    {
+      "id": "sap:744000161750618",
+      "title": "Working Student (f/m/d) - Cloud Developer for SAP Document AI",
+      "company": "SAP SE",
+      "category": "B_fully_remote_germany",
+      "official_url": "https://jobs.sap.com/en/jobs/744000161750618/working-student-fmd-cloud-developer-for-sap-document-ai/",
+      "location": "Walldorf",
+      "contract_type": "Working Student",
+      "company_size_status": "verified_large_company",
+      "work_form": "no explicit 100% remote evidence",
+      "eligibility_status": "excluded_not_fully_remote",
+      "exclusion_reason": "Official discovery result is located in Walldorf and contains no explicit 100% remote-in-Germany evidence.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "SAP official portal"
+      ]
+    },
+    {
+      "id": "sap:744000161826128",
+      "title": "Working Student SAP Engagement Cloud (f/m/d) – AI Product Builder for Product Brain",
+      "company": "SAP SE",
+      "category": "B_fully_remote_germany",
+      "official_url": "https://jobs.sap.com/en/jobs/744000161826128/working-student-sap-engagement-cloud-fmd-ai-product-builder-for-product-brain/",
+      "company_size_status": "verified_large_company",
+      "eligibility_status": "closed",
+      "exclusion_reason": "Direct official vacancy URL returned HTTP 404 on 2026-11-30.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "SAP official portal"
+      ]
+    },
+    {
+      "id": "sap:744000159962909",
+      "title": "Working Student (f/m/d) - AI-Enhanced Optimization & GPU Computing",
+      "company": "SAP SE",
+      "category": "B_fully_remote_germany",
+      "official_url": "https://jobs.sap.com/de/stellen/744000159962909/working-student-fmd-ai-enhanced-optimization-gpu-computing/",
+      "location": "Walldorf",
+      "contract_type": "Working Student, Part-time",
+      "company_size_status": "verified_large_company",
+      "work_form": "hybrid",
+      "eligibility_status": "excluded_not_fully_remote",
+      "exclusion_reason": "Official listing says Hybrid in Walldorf; it does not meet B.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "SAP official portal"
+      ]
+    },
+    {
+      "id": "redcare:744000163688229",
+      "title": "Working Student – Data & AI Platform (m/f/d)",
+      "company": "Redcare Pharmacy",
+      "category": "B_fully_remote_germany",
+      "official_url": "https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000163688229-working-student-data-ai-platform-m-f-d-",
+      "location": "Cologne (role text; remote contract has anchor days)",
+      "contract_type": "Working Student, Part-time",
+      "company_size_status": "verified_large_company",
+      "work_form": "remote contract with reimbursed office anchor days",
+      "eligibility_status": "closed",
+      "exclusion_reason": "Official SmartRecruiters page says 'Sorry, this job has expired'; anchor days would also not meet a strict 100% remote interpretation.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "third-party remote-job discovery",
+        "Redcare Pharmacy official SmartRecruiters"
+      ]
+    },
+    {
+      "id": "black-semiconductor:50026967-6217-4f32-a07b-887f8d8aa5eb",
+      "title": "Working Student – Data & AI (f/m/d)",
+      "company": "Black Semiconductor GmbH",
+      "category": "B_fully_remote_germany",
+      "official_url": "https://jobs.ashbyhq.com/blacksemiconductor/50026967-6217-4f32-a07b-887f8d8aa5eb",
+      "location": "Aachen (third-party discovery)",
+      "contract_type": "Working Student",
+      "company_size_status": "company_size_unverified",
+      "eligibility_status": "closed",
+      "exclusion_reason": "Direct official ATS URL returned HTTP 404 on 2026-11-30; company-size and B-remote conditions were therefore not verifiable.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "third-party remote-job discovery",
+        "Black Semiconductor official ATS"
+      ]
+    },
+    {
+      "id": "rohde-schwarz:1723713",
+      "title": "Werkstudent Entwicklung Softwaretests im Bereich SigInt Simulation (m/w/d)",
+      "company": "Rohde & Schwarz GmbH & Co. KG",
+      "category": "B_fully_remote_germany",
+      "official_url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-entwicklung-softwaretests-im-bereich-sigint-simulation-m-w-d_251563-1723713.html",
+      "location": "München",
+      "contract_type": "Werkstudent, Vollzeit, befristet",
+      "company_size_status": "verified_large_company",
+      "work_form": "mobile work possible; central workplace München",
+      "eligibility_status": "excluded_location_not_remote",
+      "exclusion_reason": "Official page makes München the central workplace; mobile work is not B-eligible.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "Rohde & Schwarz official portal"
+      ]
+    },
+    {
+      "id": "rohde-schwarz:1724982",
+      "title": "Working Student Software Engineering & Infrastructure, System Software R/CESM (m/w/d)",
+      "company": "Rohde & Schwarz GmbH & Co. KG",
+      "category": "B_fully_remote_germany",
+      "official_url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/working-student-software-engineering-infrastructure-system-software-r-cesm-m-w-d_251563-1724982.html",
+      "location": "Kiel",
+      "contract_type": "Working Student, Part-time, limited",
+      "company_size_status": "verified_large_company",
+      "work_form": "mobile work possible; central workplace Kiel",
+      "eligibility_status": "excluded_location_not_remote",
+      "exclusion_reason": "Official page makes Kiel the central workplace; mobile work is not B-eligible.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "Rohde & Schwarz official portal"
+      ]
+    },
+    {
+      "id": "rohde-schwarz:1683072",
+      "title": "Werkstudent Softwareentwicklung Signal- und Spektrumanalysatoren (m/w/d)",
+      "company": "Rohde & Schwarz GmbH & Co. KG",
+      "category": "B_fully_remote_germany",
+      "official_url": "https://www.co.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-softwareentwicklung-signal-und-spektrumanalysatoren-m-w-d_251563-1683072.html",
+      "location": "Meckenheim",
+      "contract_type": "Werkstudent, Teilzeit, befristet",
+      "company_size_status": "verified_large_company",
+      "work_form": "mobile work possible; central workplace Meckenheim",
+      "eligibility_status": "excluded_location_not_remote",
+      "exclusion_reason": "Official page makes Meckenheim the central workplace; mobile work is not B-eligible.",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "source_discovery": [
+        "Rohde & Schwarz official portal"
       ]
     }
   ]
