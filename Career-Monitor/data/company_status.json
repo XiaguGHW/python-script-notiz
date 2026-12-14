@@ -1,125 +1,125 @@
 {
   "schema_version": 1,
-  "last_full_scan": "2026-12-07",
+  "last_full_scan": "2026-12-14",
   "last_scan_access_summary": {
-    "scan_date": "2026-12-07",
+    "scan_date": "2026-12-14",
     "configured_companies": 16,
-    "additional_companies_checked": 2,
+    "additional_companies_checked": 0,
     "official_entry_or_role_pages_verified": 16,
     "official_entry_partial_or_restricted": 4,
-    "scope": "逐一检查16家配置公司官方入口或岗位级页面；第三方仅作发现。"
+    "scope": "逐一检查16家配置公司官方入口或岗位级页面；第三方仅用于定向发现和补全线索，未充当推荐资格证据。"
   },
   "companies": {
     "Bosch": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://jobs.bosch.de/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "两条12月技术新帖均明确 Pflichtpraktikum，排除；无推荐。",
+      "result": "官方岗位页复查：新鲜技术线索仍为 Mandatory Internship/Pflichtpraktikum；无合格新岗。",
       "candidate_records": 19
     },
     "Mercedes-Benz": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://jobs.mercedes-benz.com/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "MER000479Y已下线；MER0004AI2合同类型冲突且无合格新鲜度。",
+      "result": "官方页核验新增 MER0004B1D（Python 工具开发）与 MER0004AVU（AI/自动化）；均高度相关但官方未公开发布日/合格截止日，记 status_unclear；已知 MER0004A23 直链现为岗位未找到。",
       "candidate_records": 61
     },
     "Porsche": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://www.porsche.com/germany/aboutporsche/jobs/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "J000002183允许Gap-Year但无官方发布日或合格截止日。",
+      "result": "官方页核验新增 J000018088（KI & Data Analytics，Zuffenhausen，可 Gap-Year）；无发布日/合格截止日，记 status_unclear。",
       "candidate_records": 7
     },
     "MAHLE": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://jobs.mahle.com/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "官方入口与定向检索无合格新岗。",
+      "result": "官方入口与定向检索已覆盖；无岗位级可核验的新合格职位。",
       "candidate_records": 0
     },
     "Vector Informatik": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://www.vector.com/de/de/unternehmen/karriere/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "官方入口与定向检索无合格新岗。",
+      "result": "官方学生入口与定向检索已覆盖；无岗位级可核验的新合格职位。",
       "candidate_records": 3
     },
     "Festo": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://www.festo.com/de/de/e/karriere-id_316/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "官方学生入口无实质匹配技术新岗。",
+      "result": "官方学生入口与定向检索已覆盖；未发现实质匹配的新技术学生岗。",
       "candidate_records": 0
     },
     "TRUMPF": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://www.trumpf.com/de_DE/karriere/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "SS27技术岗截止2027-04-30，超过未来3个月窗口；本期均不推荐。",
+      "result": "官方 Workday 复查：SS27 相关岗仍可见但发布超过20天、截止日超出未来3个月窗口；不推荐。",
       "candidate_records": 10
     },
     "IBM Deutschland": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://www.ibm.com/careers/search",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "未发现A类或明确德国100%远程学生岗。",
+      "result": "官方德国职位入口与定向检索已覆盖；无 A 类或明确100%远程德国学生岗。",
       "candidate_records": 0
     },
     "Rohde & Schwarz": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://www.rohde-schwarz.com/de/karriere/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "异地技术岗仅mobile work，均不符合A/B。",
+      "result": "官方页新增 München Digital Innovation & AI；仅 mobile work，排除B。",
       "candidate_records": 6
     },
     "Drees & Sommer": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://career.dreso.com/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "Stuttgart IAM岗当前可见但无发布日/合格截止日。",
+      "result": "官方 Stuttgart IAM 岗可见但无新鲜度证据；无新推荐。",
       "candidate_records": 4
     },
     "SAP": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://jobs.sap.com/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "新增AI/Data学生岗均Hybrid并有办公室要求，排除B。",
+      "result": "官方学生岗为 Hybrid/有办公室要求；无明确100% remote Germany。",
       "candidate_records": 6
     },
     "Siemens": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://jobs.siemens.com/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "无明确100% remote Germany的相关学生新岗。",
+      "result": "官方入口与定向检索覆盖；无明确100% remote Germany的相关学生新岗。",
       "candidate_records": 0
     },
     "Deutsche Telekom": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://www.telekom.com/de/karriere",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "AI岗位在Hamburg且非100%远程，排除B。",
+      "result": "官方AI学生岗仍锚定 Hamburg/Cologne且非100%远程。",
       "candidate_records": 1
     },
     "Zalando": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://jobs.zalando.com/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "Berlin技术学生岗无100%远程证据，排除B。",
+      "result": "官方说明学生岗默认与合同办公城市绑定；无明确100% Germany remote新岗。",
       "candidate_records": 0
     },
     "DATEV": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://karriere.datev.de/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "仅部分remote，无明确100% Germany remote新岗。",
+      "result": "官方学生入口仅说明可部分remote；无明确100% Germany remote新岗。",
       "candidate_records": 0
     },
     "Celonis": {
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "official_url": "https://careers.celonis.com/",
       "access_status": "entry_accessible_targeted_full_scan",
-      "result": "学生岗位通常在所列地点；Data&AI岗为Munich hybrid。",
+      "result": "官方明确学生岗通常在所列地点现场、最多灵活Homeoffice；无合格B岗。",
       "candidate_records": 0
     },
     "TransnetBW GmbH": {
@@ -173,5 +173,5 @@
       "candidate_records": 1
     }
   },
-  "note": "2026-12-07 full scan; no NEW/UPDATED role met every hard filter."
+  "note": "2026-12-14 full Career Monitor scan; no NEW/UPDATED role met every hard filter."
 }
