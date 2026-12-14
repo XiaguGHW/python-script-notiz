@@ -573,7 +573,7 @@
       "eligibility_status": "status_unclear",
       "exclusion_reason": "Current official page is accessible, but it exposes neither an official publication date nor a qualifying deadline.",
       "first_seen": "2026-09-28",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "source_discovery": [
         "Drees & Sommer official career site"
       ]
@@ -2570,10 +2570,10 @@
       "commute_status": "status_unclear",
       "work_form": "not_stated",
       "match_score": 4,
-      "eligibility_status": "status_unclear",
-      "exclusion_reason": "Current official role was discovered, with a substantive Python/analysis/AI-tools match, but official publication date/deadline and location evidence were not exposed; it cannot be recommended under the freshness and A-location rules.",
+      "eligibility_status": "closed",
+      "exclusion_reason": "Exact official vacancy URL redirects to the Mercedes-Benz job-not-found page on 2026-12-14.",
       "first_seen": "2026-11-16",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-14",
       "source_discovery": [
         "Mercedes-Benz official jobs",
         "targeted web search"
@@ -3948,7 +3948,7 @@
       "official_posted_date": "2026-11-01",
       "official_deadline": "2027-04-30",
       "first_seen": "2026-11-20",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "source_discovery": [
         "TRUMPF official Workday paginated search",
         "Official Workday role API"
@@ -4600,7 +4600,7 @@
       "eligibility_status": "excluded_not_fully_remote",
       "exclusion_reason": "Official listing requires regular office work and is over 20 days old by search evidence; it is not B-eligible.",
       "first_seen": "2026-11-23",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-12-14",
       "source_discovery": [
         "SAP official portal"
       ]
@@ -4618,7 +4618,7 @@
       "eligibility_status": "excluded_not_fully_remote",
       "exclusion_reason": "No explicit 100% remote-in-Germany wording on the official discovery result; location is Hamburg.",
       "first_seen": "2026-11-23",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "source_discovery": [
         "Deutsche Telekom official career page"
       ]
@@ -4920,7 +4920,7 @@
       "title": "Mandatory Internship Data Analysis & Quality Management in Automotive",
       "company": "Robert Bosch GmbH",
       "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "category": "A_stuttgart_local",
       "official_reference": "REF302422K",
       "official_url": "https://jobs.bosch.de/job/Mandatory-Internship-Data-Analysis-Quality-Management-in-Automotive-Stuttgart-Feuerbach?id=a6768d91-cd0a-429a-b12c-3024d045084c",
@@ -5033,7 +5033,7 @@
       "title": "Intern Technology Consultant – Data & AI",
       "company": "Celonis SE",
       "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "category": "B_fully_remote_germany",
       "official_reference": "8042925003",
       "official_url": "https://careers.celonis.com/join-us/open-positions/job-detail?jobId=8042925003",
@@ -5064,6 +5064,90 @@
       "exclusion_reason": "No explicit 100% Germany-remote evidence.",
       "source_discovery": [
         "Zalando official jobs"
+      ]
+    },
+    {
+      "id": "mercedes:MER0004B1D",
+      "title": "Werkstudent*in Toolentwicklung",
+      "company": "Mercedes-Benz AG",
+      "category": "A_stuttgart_local",
+      "official_reference": "MER0004B1D",
+      "official_url": "https://jobs.mercedes-benz.com/en/werkstudent%2Ain-toolentwicklung-250914-mer0004b1d",
+      "location": "Sindelfingen (third-party location corroboration; official retrievable text has no location header)",
+      "contract_type": "Werkstudent, Teilzeit",
+      "company_size_status": "verified_large_group",
+      "commute_status": "status_unclear",
+      "work_form": "hybrid claimed by third party; not official evidence",
+      "eligibility_status": "status_unclear",
+      "exclusion_reason": "Current official page verifies Werkstudent, Python tool development and automation, but it exposes neither official publication date nor a qualifying deadline; third-party dates cannot satisfy freshness.",
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "source_discovery": [
+        "Stepstone",
+        "Mercedes-Benz official jobs",
+        "Bundesagentur für Arbeit"
+      ]
+    },
+    {
+      "id": "mercedes:MER0004AVU",
+      "title": "Werkstudent*in AI & Automatisierung",
+      "company": "Mercedes-Benz AG",
+      "category": "A_stuttgart_local",
+      "official_reference": "MER0004AVU",
+      "official_url": "https://jobs.mercedes-benz.com/werkstudentin-ai-and-automatisierung-248096-mer0004avu",
+      "location": "Sindelfingen (third-party location corroboration; official retrievable text has no location header)",
+      "contract_type": "Werkstudent, Teilzeit",
+      "company_size_status": "verified_large_group",
+      "commute_status": "status_unclear",
+      "work_form": "not stated",
+      "eligibility_status": "status_unclear",
+      "exclusion_reason": "Official page verifies a current Werkstudent AI/automation role and substantive Python/agent/automation match, but no official publication date or qualifying deadline is exposed.",
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "source_discovery": [
+        "Mercedes-Benz official jobs",
+        "Bundesagentur für Arbeit",
+        "targeted web search"
+      ]
+    },
+    {
+      "id": "porsche:J000018088",
+      "title": "Praktikum KI & Data Analytics",
+      "company": "Dr. Ing. h.c. F. Porsche AG",
+      "category": "A_stuttgart_local",
+      "official_reference": "J000018088",
+      "official_url": "https://jobs.porsche.com/index.php?ac=jobad&id=18088",
+      "location": "Stuttgart-Zuffenhausen",
+      "contract_type": "Praktikum, Vollzeit, 3–6 Monate",
+      "company_size_status": "verified_large_group",
+      "commute_status": "verified_within_60m",
+      "work_form": "not stated",
+      "eligibility_status": "status_unclear",
+      "exclusion_reason": "Official current page allows a Gap-Year internship and matches AI/data work, but lacks official publication date and qualifying deadline.",
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "source_discovery": [
+        "Porsche official jobs",
+        "targeted web search"
+      ]
+    },
+    {
+      "id": "rohde-schwarz:1733579",
+      "title": "Werkstudent Digital Innovation & AI (m/w/d)",
+      "company": "Rohde & Schwarz GmbH & Co. KG",
+      "category": "B_fully_remote_germany",
+      "official_reference": "3953",
+      "official_url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-digital-innovation-ai-m-w-d_251563-1733579.html",
+      "location": "München",
+      "contract_type": "Werkstudent, Teilzeit, befristet",
+      "company_size_status": "verified_large_company_15000_plus",
+      "work_form": "mobile work possible; central workplace München",
+      "eligibility_status": "excluded_not_fully_remote",
+      "exclusion_reason": "Official page identifies München as the central workplace; mobile work is not explicit 100% remote in Germany.",
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "source_discovery": [
+        "Rohde & Schwarz official jobs"
       ]
     }
   ]
